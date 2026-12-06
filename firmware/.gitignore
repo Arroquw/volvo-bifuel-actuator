@@ -1,0 +1,8 @@
+test/sim
+test/sim_san
+test/sim_cov
+test/*.csv
+test/*.log
+test/*.gcda
+test/*.gcno
+test/*.gcov
